@@ -128,7 +128,7 @@ chenguodong@gmail.com
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 1.0.0 | 2026-11-26 | Initial standalone release extracted for Chrome Web Store with EN/zh_CN localization and minimal `storage` / `alarms` / `tabs` permissions. | Draft |
+| 1.0.0 | 2026-11-26 | Submitted to CWS (Item ID: pobnhldafmodhcamipllolgiboickahg). | Pending review |
 
 ## Review Notes
 

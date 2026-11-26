@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="55%" stop-color="#0b1622"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <!-- Left Hero Feature Summary -->
+  <text x="80" y="170" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#34d399" letter-spacing="1.5">SAFE UNFOLLOW FOR X</text>
+  <text x="80" y="232" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="44" font-weight="800" fill="#ffffff">Clean Up Your Following</text>
+  <text x="80" y="286" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="44" font-weight="800" fill="#6ee7b7">Without Rate-Limit Risk</text>
+
+  <rect x="80" y="340" width="540" height="82" rx="14" fill="rgba(22,34,49,0.9)" stroke="#2b3a4a"/>
+  <text x="106" y="374" font-family="-apple-system,sans-serif" font-size="17" font-weight="700" fill="#fff">🛡️ Verified &amp; Whitelist Protection</text>
+  <text x="106" y="402" font-family="-apple-system,sans-serif" font-size="14" fill="#94a3b8">Protect verified creators and custom @handles permanently</text>
+
+  <rect x="80" y="440" width="540" height="82" rx="14" fill="rgba(22,34,49,0.9)" stroke="#2b3a4a"/>
+  <text x="106" y="474" font-family="-apple-system,sans-serif" font-size="17" font-weight="700" fill="#fff">⏱️ Strict 1m / 1h / 24h Pacing Quotas</text>
+  <text x="106" y="502" font-family="-apple-system,sans-serif" font-size="14" fill="#94a3b8">Max 2/min cap, randomized 30–45s intervals &amp; automatic pauses</text>
+
+  <rect x="80" y="540" width="540" height="82" rx="14" fill="rgba(22,34,49,0.9)" stroke="#2b3a4a"/>
+  <text x="106" y="574" font-family="-apple-system,sans-serif" font-size="17" font-weight="700" fill="#fff">🔒 100% Local · Bilingual EN / 中文</text>
+  <text x="106" y="602" font-family="-apple-system,sans-serif" font-size="14" fill="#94a3b8">Zero external servers, zero analytics, instant schedule &amp; resume</text>
+
+  <!-- Right Toolbar Popup Mock -->
+  <rect x="700" y="76" width="490" height="648" rx="18" fill="#0b1622" stroke="#34d399" stroke-width="2"/>
+  <!-- Popup Header -->
+  <rect x="726" y="100" width="38" height="38" rx="10" fill="#10b981"/>
+  <text x="745" y="126" font-family="-apple-system,sans-serif" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">✓</text>
+  <text x="778" y="118" font-family="-apple-system,sans-serif" font-size="18" font-weight="800" fill="#fff">Safe Unfollow for X</text>
+  <text x="778" y="138" font-family="-apple-system,sans-serif" font-size="12.5" fill="#6ee7b7">100% Local · Human-Paced Safety</text>
+  <rect x="1096" y="106" width="68" height="26" rx="13" fill="#475569"/>
+  <text x="1130" y="123" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Idle</text>
+
+  <!-- Quota Card -->
+  <rect x="726" y="158" width="438" height="122" rx="12" fill="#162231" stroke="#2b3a4a"/>
+  <text x="744" y="186" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#94a3b8">RATE-LIMIT QUOTAS</text>
+  <rect x="980" y="168" width="168" height="28" rx="14" fill="#10b981"/>
+  <text x="1064" y="186" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#052e16" text-anchor="middle">Open Following Page</text>
+  <rect x="744" y="208" width="128" height="56" rx="8" fill="#0f172a" stroke="#2b3a4a"/>
+  <text x="808" y="228" font-family="-apple-system,sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">1m</text>
+  <text x="808" y="251" font-family="-apple-system,sans-serif" font-size="16" font-weight="800" fill="#34d399" text-anchor="middle">0 / 2</text>
+  <rect x="882" y="208" width="128" height="56" rx="8" fill="#0f172a" stroke="#2b3a4a"/>
+  <text x="946" y="228" font-family="-apple-system,sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">1h</text>
+  <text x="946" y="251" font-family="-apple-system,sans-serif" font-size="16" font-weight="800" fill="#38bdf8" text-anchor="middle">12 / 30</text>
+  <rect x="1020" y="208" width="128" height="56" rx="8" fill="#0f172a" stroke="#2b3a4a"/>
+  <text x="1084" y="228" font-family="-apple-system,sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">24h</text>
+  <text x="1084" y="251" font-family="-apple-system,sans-serif" font-size="16" font-weight="800" fill="#f8fafc" text-anchor="middle">38 / 100</text>
+
+  <!-- Settings Card -->
+  <rect x="726" y="298" width="438" height="352" rx="12" fill="#162231" stroke="#2b3a4a"/>
+  <text x="744" y="326" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#94a3b8">FILTER &amp; PACING SETTINGS</text>
+  <text x="744" y="362" font-family="-apple-system,sans-serif" font-size="13.5" fill="#e2e8f0">Target filter</text>
+  <rect x="920" y="342" width="228" height="30" rx="6" fill="#0f172a" stroke="#3c4d60"/>
+  <text x="1034" y="362" font-family="-apple-system,sans-serif" font-size="12.5" fill="#fff" text-anchor="middle">Non-verified accounts (default) ▾</text>
+
+  <text x="744" y="402" font-family="-apple-system,sans-serif" font-size="13.5" fill="#e2e8f0">Per-minute safety cap</text>
+  <text x="1148" y="402" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="end">Max 2 / min (strict)</text>
+
+  <text x="744" y="442" font-family="-apple-system,sans-serif" font-size="13.5" fill="#e2e8f0">Hourly limit</text>
+  <rect x="1064" y="422" width="84" height="28" rx="6" fill="#0f172a" stroke="#3c4d60"/>
+  <text x="1106" y="441" font-family="-apple-system,sans-serif" font-size="13" fill="#fff" text-anchor="middle">30</text>
+
+  <text x="744" y="482" font-family="-apple-system,sans-serif" font-size="13.5" fill="#e2e8f0">24-hour limit</text>
+  <rect x="1064" y="462" width="84" height="28" rx="6" fill="#0f172a" stroke="#3c4d60"/>
+  <text x="1106" y="481" font-family="-apple-system,sans-serif" font-size="13" fill="#fff" text-anchor="middle">100</text>
+
+  <text x="744" y="522" font-family="-apple-system,sans-serif" font-size="13.5" fill="#e2e8f0">Min / Max random delay (sec)</text>
+  <rect x="1010" y="502" width="60" height="28" rx="6" fill="#0f172a" stroke="#3c4d60"/>
+  <text x="1040" y="521" font-family="-apple-system,sans-serif" font-size="13" fill="#fff" text-anchor="middle">30</text>
+  <rect x="1088" y="502" width="60" height="28" rx="6" fill="#0f172a" stroke="#3c4d60"/>
+  <text x="1118" y="521" font-family="-apple-system,sans-serif" font-size="13" fill="#fff" text-anchor="middle">45</text>
+
+  <text x="744" y="560" font-family="-apple-system,sans-serif" font-size="12.5" fill="#cbd5e1">Whitelist (@handles)</text>
+  <text x="1148" y="560" font-family="-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#6ee7b7" text-anchor="end">3</text>
+  <rect x="744" y="570" width="404" height="64" rx="8" fill="#0f172a" stroke="#3c4d60"/>
+  <text x="758" y="594" font-family="-apple-system,sans-serif" font-size="13" fill="#e2e8f0">karpathy</text>
+  <text x="758" y="616" font-family="-apple-system,sans-serif" font-size="13" fill="#e2e8f0">elenacodes</text>
+
+  <!-- Footer Buttons -->
+  <rect x="726" y="666" width="136" height="36" rx="18" fill="#10b981"/>
+  <text x="794" y="689" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#052e16" text-anchor="middle">Save Settings</text>
+  <rect x="874" y="666" width="122" height="36" rx="18" fill="#1e293b" stroke="#475569"/>
+  <text x="935" y="689" font-family="-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">Reset Quota</text>
+</svg>
