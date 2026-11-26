@@ -42,7 +42,7 @@ PERMISSIONS
 • Access to x.com and twitter.com — Required to inspect your Following list, highlight matched accounts, and click native Unfollow controls at your chosen pace.
 
 SUPPORT
-Questions or bug reports? Contact guodong.chen@outlook.com or open an issue at https://github.com/oakvillechen/safe-unfollow-for-x.
+Questions or bug reports? Contact chenguodong@gmail.com or open an issue at https://github.com/oakvillechen/safe-unfollow-for-x.
 
 Version 1.0.0 — Initial public release.
 
@@ -116,10 +116,10 @@ English (with Simplified Chinese `zh_CN` localization)
 ## Developer Info
 
 **Publisher Name** [REQUIRED]
-*(Fill in your Chrome Web Store developer name)*
+Cortex Dream
 
 **Contact Email** [REQUIRED]
-*(Fill in your monitored developer email)*
+chenguodong@gmail.com
 
 **Support URL / Email** [RECOMMENDED]
 `https://github.com/oakvillechen/safe-unfollow-for-x/issues`

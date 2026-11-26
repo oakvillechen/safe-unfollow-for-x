@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="50%" stop-color="#0b1622"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg2)"/>
+  <rect x="0" y="0" width="1280" height="68" fill="#0f172a"/>
+  <line x1="0" y1="68" x2="1280" y2="68" stroke="#1e293b" stroke-width="2"/>
+  <text x="48" y="42" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="22" font-weight="800" fill="#f8fafc">Safe Unfollow for X</text>
+  <rect x="266" y="21" width="256" height="28" rx="14" fill="rgba(16,185,129,0.16)" stroke="rgba(52,211,153,0.45)"/>
+  <text x="394" y="40" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="middle">Following Audit &amp; Human-Paced Safety</text>
+
+  <!-- Following List Mock -->
+  <rect x="64" y="96" width="730" height="668" rx="16" fill="#000000" stroke="#2f3336" stroke-width="1.5"/>
+  <text x="92" y="136" font-family="-apple-system,sans-serif" font-size="18" font-weight="800" fill="#e7e9ea">Following</text>
+  <line x1="64" y1="154" x2="794" y2="154" stroke="#2f3336"/>
+
+  <!-- User 1: Verified (Protected) -->
+  <circle cx="110" cy="204" r="22" fill="#1d9bf0"/>
+  <text x="110" y="210" font-family="-apple-system,sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">SL</text>
+  <text x="148" y="198" font-family="-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#e7e9ea">Sam Lin ✓</text>
+  <text x="148" y="220" font-family="-apple-system,sans-serif" font-size="13.5" fill="#71767b">@samlin_ai · Follows you</text>
+  <rect x="530" y="188" width="112" height="32" rx="16" fill="transparent" stroke="#536471"/>
+  <text x="586" y="209" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e7e9ea" text-anchor="middle">Following</text>
+  <rect x="652" y="190" width="108" height="28" rx="14" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="706" y="208" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#7dd3fc" text-anchor="middle">🛡️ Verified</text>
+  <line x1="64" y1="252" x2="794" y2="252" stroke="#2f3336"/>
+
+  <!-- User 2: Highlighted Target -->
+  <rect x="74" y="262" width="710" height="86" rx="10" fill="rgba(244,33,46,0.08)" stroke="rgba(244,33,46,0.65)" stroke-dasharray="6 4" stroke-width="2"/>
+  <circle cx="110" cy="304" r="22" fill="#475569"/>
+  <text x="110" y="310" font-family="-apple-system,sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">IN</text>
+  <text x="148" y="298" font-family="-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#e7e9ea">Inactive Promo 2023</text>
+  <text x="148" y="320" font-family="-apple-system,sans-serif" font-size="13.5" fill="#71767b">@inactive_promo · Non-verified</text>
+  <rect x="530" y="288" width="112" height="32" rx="16" fill="transparent" stroke="#536471"/>
+  <text x="586" y="309" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e7e9ea" text-anchor="middle">Following</text>
+  <rect x="652" y="290" width="96" height="28" rx="14" fill="#273340" stroke="#536471"/>
+  <text x="700" y="308" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#eff3f4" text-anchor="middle">🛡️ Keep</text>
+
+  <!-- User 3: Whitelisted -->
+  <circle cx="110" cy="404" r="22" fill="#059669"/>
+  <text x="110" y="410" font-family="-apple-system,sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">EC</text>
+  <text x="148" y="398" font-family="-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#e7e9ea">Elena Chen</text>
+  <text x="148" y="420" font-family="-apple-system,sans-serif" font-size="13.5" fill="#71767b">@elenacodes · Protected in whitelist</text>
+  <rect x="530" y="388" width="112" height="32" rx="16" fill="transparent" stroke="#536471"/>
+  <text x="586" y="409" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e7e9ea" text-anchor="middle">Following</text>
+  <rect x="652" y="390" width="96" height="28" rx="14" fill="#00ba7c"/>
+  <text x="700" y="408" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">🛡️ Kept</text>
+  <line x1="64" y1="452" x2="794" y2="452" stroke="#2f3336"/>
+
+  <!-- User 4: Highlighted Target -->
+  <rect x="74" y="462" width="710" height="86" rx="10" fill="rgba(244,33,46,0.08)" stroke="rgba(244,33,46,0.65)" stroke-dasharray="6 4" stroke-width="2"/>
+  <circle cx="110" cy="504" r="22" fill="#64748b"/>
+  <text x="110" y="510" font-family="-apple-system,sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">DM</text>
+  <text x="148" y="498" font-family="-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#e7e9ea">Daily Deals Bot</text>
+  <text x="148" y="520" font-family="-apple-system,sans-serif" font-size="13.5" fill="#71767b">@dailydeals_xyz · Non-verified</text>
+  <rect x="530" y="488" width="112" height="32" rx="16" fill="transparent" stroke="#536471"/>
+  <text x="586" y="509" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e7e9ea" text-anchor="middle">Following</text>
+  <rect x="652" y="490" width="96" height="28" rx="14" fill="#273340" stroke="#536471"/>
+  <text x="700" y="508" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#eff3f4" text-anchor="middle">🛡️ Keep</text>
+
+  <!-- Right Floating Safe Unfollow Control Panel -->
+  <rect x="836" y="96" width="380" height="620" rx="16" fill="#15202b" stroke="#38444d" stroke-width="1.5"/>
+  <text x="858" y="132" font-family="-apple-system,sans-serif" font-size="16" font-weight="800" fill="#fff">🛡️ Safe Unfollow</text>
+  <rect x="1110" y="114" width="84" height="24" rx="12" fill="#00ba7c"/>
+  <text x="1152" y="130" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Running</text>
+  <line x1="836" y1="150" x2="1216" y2="150" stroke="#2f3336"/>
+
+  <!-- Quotas -->
+  <rect x="856" y="166" width="340" height="92" rx="10" fill="#1e2732"/>
+  <text x="872" y="191" font-family="-apple-system,sans-serif" font-size="13" fill="#e2e8f0">⚡ 1m used: <tspan font-weight="800" fill="#34d399">1 / 2</tspan> (max 2/min)</text>
+  <text x="872" y="217" font-family="-apple-system,sans-serif" font-size="13" fill="#e2e8f0">⏱️ 1h used: <tspan font-weight="800" fill="#38bdf8">14 / 30</tspan></text>
+  <text x="872" y="243" font-family="-apple-system,sans-serif" font-size="13" fill="#e2e8f0">📅 24h used: <tspan font-weight="800" fill="#f8fafc">42 / 100</tspan></text>
+  <rect x="1116" y="226" width="68" height="24" rx="12" fill="#273340" stroke="#4b5c6b"/>
+  <text x="1150" y="242" font-family="-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#eff3f4" text-anchor="middle">🔄 Reset</text>
+
+  <!-- Config rows -->
+  <text x="856" y="290" font-family="-apple-system,sans-serif" font-size="13" fill="#cbd5e1">Target filter:</text>
+  <rect x="996" y="271" width="200" height="28" rx="6" fill="#273340" stroke="#4b5c6b"/>
+  <text x="1096" y="289" font-family="-apple-system,sans-serif" font-size="12" fill="#fff" text-anchor="middle">🔹 Non-verified (default) ▾</text>
+
+  <text x="856" y="330" font-family="-apple-system,sans-serif" font-size="13" fill="#cbd5e1">Hourly / 24h cap:</text>
+  <rect x="1076" y="311" width="52" height="26" rx="5" fill="#273340" stroke="#4b5c6b"/>
+  <text x="1102" y="328" font-family="-apple-system,sans-serif" font-size="12" fill="#fff" text-anchor="middle">30</text>
+  <text x="1136" y="329" font-family="-apple-system,sans-serif" font-size="13" fill="#94a3b8">/</text>
+  <rect x="1144" y="311" width="52" height="26" rx="5" fill="#273340" stroke="#4b5c6b"/>
+  <text x="1170" y="328" font-family="-apple-system,sans-serif" font-size="12" fill="#fff" text-anchor="middle">100</text>
+
+  <text x="856" y="370" font-family="-apple-system,sans-serif" font-size="13" fill="#cbd5e1">Delay sec (≥30s):</text>
+  <rect x="1076" y="351" width="52" height="26" rx="5" fill="#273340" stroke="#4b5c6b"/>
+  <text x="1102" y="368" font-family="-apple-system,sans-serif" font-size="12" fill="#fff" text-anchor="middle">30</text>
+  <text x="1136" y="369" font-family="-apple-system,sans-serif" font-size="13" fill="#94a3b8">~</text>
+  <rect x="1144" y="351" width="52" height="26" rx="5" fill="#273340" stroke="#4b5c6b"/>
+  <text x="1170" y="368" font-family="-apple-system,sans-serif" font-size="12" fill="#fff" text-anchor="middle">45</text>
+
+  <!-- Plan Box -->
+  <rect x="856" y="396" width="340" height="90" rx="10" fill="#1e2732"/>
+  <text x="872" y="424" font-family="-apple-system,sans-serif" font-size="13" fill="#e2e8f0">🚀 Progress <tspan font-weight="800" fill="#fff">14 / 50</tspan> · ETA <tspan font-weight="800" fill="#fff">17:22</tspan></text>
+  <text x="872" y="449" font-family="-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Remaining ~26m · Verified protected: 182</text>
+  <text x="872" y="472" font-family="-apple-system,sans-serif" font-size="12" fill="#34d399">Auto-pauses if you leave your Following page</text>
+
+  <!-- Action Buttons -->
+  <rect x="856" y="506" width="164" height="36" rx="18" fill="#7856ff"/>
+  <text x="938" y="529" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">📜 Full Audit</text>
+  <rect x="1032" y="506" width="164" height="36" rx="18" fill="#1d9bf0"/>
+  <text x="1114" y="529" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">🔍 This Screen</text>
+  <rect x="856" y="552" width="164" height="36" rx="18" fill="#00ba7c"/>
+  <text x="938" y="575" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">▶️ Start</text>
+  <rect x="1032" y="552" width="164" height="36" rx="18" fill="#f4212e"/>
+  <text x="1114" y="575" font-family="-apple-system,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">⏹ Stop</text>
+
+  <!-- Live Log -->
+  <rect x="856" y="604" width="340" height="86" rx="8" fill="#0f172a" stroke="#2f3b47"/>
+  <text x="870" y="630" font-family="-apple-system,sans-serif" font-size="12" fill="#94a3b8">[16:38:12] ✅ Unfollowed @inactive_promo (14/50).</text>
+  <text x="870" y="654" font-family="-apple-system,sans-serif" font-size="12" fill="#34d399">Wait 34s · next @dailydeals_xyz ready</text>
+  <text x="870" y="676" font-family="-apple-system,sans-serif" font-size="11.5" fill="#64748b">100% Local · Zero External Servers</text>
+</svg>
