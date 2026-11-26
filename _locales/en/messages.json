@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "Safe Unfollow for X"
+  },
+  "extDesc": {
+    "message": "Audit your X Following list, protect verified or whitelisted accounts, and unfollow selected accounts at safe human-paced intervals."
+  },
+  "popupTitle": {
+    "message": "Safe Unfollow for X"
+  },
+  "popupSub": {
+    "message": "100% Local · Human-Paced Safety"
+  },
+  "statusIdle": {
+    "message": "Idle"
+  },
+  "statusRunning": {
+    "message": "Running"
+  },
+  "statusScheduled": {
+    "message": "Scheduled"
+  },
+  "secQuota": {
+    "message": "Rate-Limit Quotas"
+  },
+  "quotaMinute": {
+    "message": "1m"
+  },
+  "quotaHourly": {
+    "message": "1h"
+  },
+  "quotaDaily": {
+    "message": "24h"
+  },
+  "openFollowing": {
+    "message": "Open Following Page"
+  },
+  "secSettings": {
+    "message": "Filter & Pacing Settings"
+  },
+  "targetFilterLabel": {
+    "message": "Target filter"
+  },
+  "targetNonBlue": {
+    "message": "Non-verified accounts (default)"
+  },
+  "targetNonBlueUnmutual": {
+    "message": "Non-verified & not following back"
+  },
+  "targetUnmutual": {
+    "message": "All not following back"
+  },
+  "minuteCapLabel": {
+    "message": "Per-minute safety cap"
+  },
+  "minuteCapVal": {
+    "message": "Max 2 / min (strict)"
+  },
+  "hourlyLimitLabel": {
+    "message": "Hourly limit"
+  },
+  "dailyLimitLabel": {
+    "message": "24-hour limit"
+  },
+  "minDelayLabel": {
+    "message": "Min random delay (sec, ≥30)"
+  },
+  "maxDelayLabel": {
+    "message": "Max random delay (sec, ≥35)"
+  },
+  "whitelistLabel": {
+    "message": "Whitelist (@handles, one per line or comma-separated)"
+  },
+  "whitelistPh": {
+    "message": "e.g.\nkarpathy\nsama"
+  },
+  "btnSave": {
+    "message": "Save Settings"
+  },
+  "btnResetQuota": {
+    "message": "Reset Quota"
+  },
+  "savedMsg": {
+    "message": "Saved"
+  },
+  "resetQuotaMsg": {
+    "message": "Quota reset to 0"
+  }
+}

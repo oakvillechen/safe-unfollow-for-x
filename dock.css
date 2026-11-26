@@ -1,0 +1,25 @@
+/* Shared floating dock for X-Hub widgets (#xsm-floating-controller, #x-safe-panel, #xvm-leaderboard-panel) */
+#xhub-dock {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2147483640;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  max-height: calc(100vh - 28px);
+  pointer-events: none;
+}
+
+#xhub-dock > * {
+  pointer-events: auto;
+  position: relative !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  top: auto !important;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="pbg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="55%" stop-color="#0f3d3e"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="280" fill="url(#pbg2)"/>
+  <path d="M362 34 L412 52 V92 C412 124 390 146 362 156 C334 146 312 124 312 92 V52 Z" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M338 94 L355 111 L388 76" fill="none" stroke="#6ee7b7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="34" width="142" height="26" rx="13" fill="rgba(52,211,153,0.18)" stroke="rgba(52,211,153,0.5)"/>
+  <text x="99" y="51" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#6ee7b7" text-anchor="middle">HUMAN-PACED SAFETY</text>
+  <text x="28" y="108" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="32" font-weight="800" fill="#ffffff">Safe Unfollow</text>
+  <text x="28" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="22" font-weight="600" fill="#a7f3d0">for X</text>
+  <text x="28" y="182" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" fill="#cbd5e1">Whitelist &amp; verified protection · Smart quotas</text>
+  <text x="28" y="204" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" fill="#cbd5e1">Full following audit · Scheduled cleanup</text>
+  <rect x="28" y="226" width="170" height="28" rx="14" fill="#10b981"/>
+  <text x="113" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">100% Local · Zero Tracking</text>
+</svg>

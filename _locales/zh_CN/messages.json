@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "安全取关助手 for X"
+  },
+  "extDesc": {
+    "message": "在 X Following 列表全量扫描未回关或非蓝V账号，支持白名单与认证保护、拟人随机间隔、分/时/日防风控限速与定时清理。"
+  },
+  "popupTitle": {
+    "message": "安全取关助手 for X"
+  },
+  "popupSub": {
+    "message": "纯本地运行 · 拟人防风控节拍"
+  },
+  "statusIdle": {
+    "message": "待命"
+  },
+  "statusRunning": {
+    "message": "清理中"
+  },
+  "statusScheduled": {
+    "message": "已预约"
+  },
+  "secQuota": {
+    "message": "实时防风控配额"
+  },
+  "quotaMinute": {
+    "message": "1分钟"
+  },
+  "quotaHourly": {
+    "message": "本小时"
+  },
+  "quotaDaily": {
+    "message": "24小时"
+  },
+  "openFollowing": {
+    "message": "打开 Following 页"
+  },
+  "secSettings": {
+    "message": "筛选策略与限速设置"
+  },
+  "targetFilterLabel": {
+    "message": "取关目标策略"
+  },
+  "targetNonBlue": {
+    "message": "非蓝V账号 (默认)"
+  },
+  "targetNonBlueUnmutual": {
+    "message": "非蓝V 且 未回关"
+  },
+  "targetUnmutual": {
+    "message": "所有未回关账号"
+  },
+  "minuteCapLabel": {
+    "message": "1分钟安全上限"
+  },
+  "minuteCapVal": {
+    "message": "最多 2 人 (严格风控)"
+  },
+  "hourlyLimitLabel": {
+    "message": "每小时上限"
+  },
+  "dailyLimitLabel": {
+    "message": "每 24 小时上限"
+  },
+  "minDelayLabel": {
+    "message": "最小随机间隔 (秒, ≥30)"
+  },
+  "maxDelayLabel": {
+    "message": "最大随机间隔 (秒, ≥35)"
+  },
+  "whitelistLabel": {
+    "message": "白名单账号 (@handle，每行或逗号分隔，永久跳过)"
+  },
+  "whitelistPh": {
+    "message": "例如：\nkarpathy\nsama"
+  },
+  "btnSave": {
+    "message": "保存设置与白名单"
+  },
+  "btnResetQuota": {
+    "message": "重置计数"
+  },
+  "savedMsg": {
+    "message": "已保存"
+  },
+  "resetQuotaMsg": {
+    "message": "计数已清零"
+  }
+}

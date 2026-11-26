@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Safe Unfollow for X</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="../icons/icon32.png" alt="" class="logo" />
+      <div>
+        <div class="title" data-i18n="popupTitle">Safe Unfollow for X</div>
+        <div class="sub" data-i18n="popupSub">100% Local · Human-Paced Safety</div>
+      </div>
+    </div>
+    <span id="statusBadge" class="badge" data-i18n="statusIdle">Idle</span>
+  </header>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="card-title" data-i18n="secQuota">Rate-Limit Quotas</span>
+      <button type="button" id="openFollowingBtn" class="btn btn-primary" data-i18n="openFollowing">Open Following Page</button>
+    </div>
+    <div class="quota-grid">
+      <div class="q-pill"><span data-i18n="quotaMinute">1m</span><strong id="statMinute">0 / 2</strong></div>
+      <div class="q-pill"><span data-i18n="quotaHourly">1h</span><strong id="statHourly">0 / 30</strong></div>
+      <div class="q-pill"><span data-i18n="quotaDaily">24h</span><strong id="statDaily">0 / 100</strong></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-title" data-i18n="secSettings">Filter &amp; Pacing Settings</div>
+    <div class="row">
+      <span data-i18n="targetFilterLabel">Target filter</span>
+      <select id="targetFilter">
+        <option value="non_blue" data-i18n="targetNonBlue">Non-verified accounts (default)</option>
+        <option value="non_blue_unmutual" data-i18n="targetNonBlueUnmutual">Non-verified &amp; not following back</option>
+        <option value="unmutual" data-i18n="targetUnmutual">All not following back</option>
+      </select>
+    </div>
+    <div class="row">
+      <span data-i18n="minuteCapLabel">Per-minute safety cap</span>
+      <span class="safe-note" data-i18n="minuteCapVal">Max 2 / min (strict)</span>
+    </div>
+    <div class="row">
+      <span data-i18n="hourlyLimitLabel">Hourly limit</span>
+      <input type="number" id="hourlyLimit" min="1" max="120" value="30" />
+    </div>
+    <div class="row">
+      <span data-i18n="dailyLimitLabel">24-hour limit</span>
+      <input type="number" id="dailyLimit" min="1" max="1000" value="100" />
+    </div>
+    <div class="row">
+      <span data-i18n="minDelayLabel">Min random delay (sec, ≥30)</span>
+      <input type="number" id="minDelaySec" min="30" max="300" value="30" />
+    </div>
+    <div class="row">
+      <span data-i18n="maxDelayLabel">Max random delay (sec, ≥35)</span>
+      <input type="number" id="maxDelaySec" min="35" max="600" value="45" />
+    </div>
+    <div class="field">
+      <label for="whitelist">
+        <span data-i18n="whitelistLabel">Whitelist (@handles)</span>
+        <span id="whitelistCount" class="count">0</span>
+      </label>
+      <textarea id="whitelist" data-i18n-ph="whitelistPh" placeholder="karpathy&#10;sama"></textarea>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-btns">
+      <button type="button" id="saveBtn" class="btn btn-primary" data-i18n="btnSave">Save Settings</button>
+      <button type="button" id="resetQuotaBtn" class="btn" data-i18n="btnResetQuota">Reset Quota</button>
+    </div>
+    <span id="toast" class="toast"></span>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
