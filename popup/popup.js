@@ -1,5 +1,4 @@
 const $ = (id) => document.getElementById(id);
-const msg = (key, fallback = '') => chrome.i18n.getMessage(key) || fallback;
 
 const MINUTE = 60 * 1000;
 const HOUR = 3600 * 1000;
@@ -11,8 +10,36 @@ const DEFAULT_CONFIG = {
   dailyLimit: 100,
   minDelaySec: 30,
   maxDelaySec: 45,
-  targetFilter: 'non_blue'
+  targetFilter: 'non_blue',
+  uiLanguage: 'auto'
 };
+
+let activeDict = null;
+
+function resolveLocale(pref) {
+  if (pref === 'en' || pref === 'zh_CN') return pref;
+  const ui = chrome.i18n?.getUILanguage?.() || navigator.language || 'en';
+  return /^zh/i.test(ui) ? 'zh_CN' : 'en';
+}
+
+async function loadLocaleDict(pref) {
+  const loc = resolveLocale(pref);
+  try {
+    const res = await fetch(chrome.runtime.getURL(`_locales/${loc}/messages.json`));
+    if (res.ok) {
+      activeDict = await res.json();
+      return;
+    }
+  } catch (_) {}
+  activeDict = null;
+}
+
+function msg(key, fallback = '') {
+  if (activeDict && activeDict[key] && activeDict[key].message) {
+    return activeDict[key].message;
+  }
+  return chrome.i18n.getMessage(key) || fallback;
+}
 
 function applyI18n() {
   document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -71,6 +98,7 @@ function renderStats(stored) {
 
 function populateForm(stored) {
   const cfg = { ...DEFAULT_CONFIG, ...(stored.xSafeConfig || {}) };
+  $('uiLanguage').value = cfg.uiLanguage || 'auto';
   $('targetFilter').value = cfg.targetFilter || 'non_blue';
   $('hourlyLimit').value = cfg.hourlyLimit;
   $('dailyLimit').value = cfg.dailyLimit;
@@ -82,7 +110,6 @@ function populateForm(stored) {
 }
 
 async function init() {
-  applyI18n();
   const stored = await chrome.storage.local.get([
     'xSafeConfig',
     'xSafeHistory',
@@ -90,8 +117,22 @@ async function init() {
     'xSafeJob',
     'xSafeMe'
   ]);
+  const initialLang = stored.xSafeConfig?.uiLanguage || 'auto';
+  await loadLocaleDict(initialLang);
+  applyI18n();
   renderStats(stored);
   populateForm(stored);
+
+  $('uiLanguage').addEventListener('change', async () => {
+    const uiLanguage = $('uiLanguage').value || 'auto';
+    await loadLocaleDict(uiLanguage);
+    applyI18n();
+    const cur = await chrome.storage.local.get(['xSafeConfig', 'xSafeHistory', 'xSafeJob']);
+    const nextCfg = { ...DEFAULT_CONFIG, ...(cur.xSafeConfig || {}), uiLanguage };
+    await chrome.storage.local.set({ xSafeConfig: nextCfg });
+    renderStats({ ...cur, xSafeConfig: nextCfg });
+    showToast(msg('savedMsg', 'Saved'));
+  });
 
   $('whitelist').addEventListener('input', () => {
     $('whitelistCount').textContent = String(parseWhitelist($('whitelist').value).length);
@@ -108,7 +149,8 @@ async function init() {
       dailyLimit,
       minDelaySec,
       maxDelaySec,
-      targetFilter: $('targetFilter').value || 'non_blue'
+      targetFilter: $('targetFilter').value || 'non_blue',
+      uiLanguage: $('uiLanguage').value || 'auto'
     };
     const xSafeWhitelist = parseWhitelist($('whitelist').value);
 

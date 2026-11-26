@@ -85,5 +85,8 @@
   },
   "resetQuotaMsg": {
     "message": "计数已清零"
+  },
+  "langAuto": {
+    "message": "自动"
   }
 }

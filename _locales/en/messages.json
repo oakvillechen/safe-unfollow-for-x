@@ -85,5 +85,8 @@
   },
   "resetQuotaMsg": {
     "message": "Quota reset to 0"
+  },
+  "langAuto": {
+    "message": "Auto"
   }
 }

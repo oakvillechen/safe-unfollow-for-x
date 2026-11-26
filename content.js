@@ -10,11 +10,17 @@
   if (document.getElementById('x-safe-panel')) return;
   document.documentElement.dataset.xsuMounted = '1';
 
-  const uiLang = (chrome.i18n && typeof chrome.i18n.getUILanguage === 'function')
+  const browserUiLang = (chrome.i18n && typeof chrome.i18n.getUILanguage === 'function')
     ? chrome.i18n.getUILanguage()
     : navigator.language || 'en';
-  const isZh = /^zh/i.test(uiLang);
+  let isZh = /^zh/i.test(browserUiLang);
   const t = (zh, en) => (isZh ? zh : en);
+
+  function computeIsZh(pref) {
+    if (pref === 'zh_CN') return true;
+    if (pref === 'en') return false;
+    return /^zh/i.test(browserUiLang);
+  }
 
   let isRunning = false;
   let isFullScanning = false;
@@ -29,7 +35,8 @@
     dailyLimit: 100,
     minDelaySec: 30,
     maxDelaySec: 45,
-    targetFilter: 'non_blue'
+    targetFilter: 'non_blue',
+    uiLanguage: 'auto'
   };
 
   let config = { ...DEFAULT_CONFIG };
@@ -56,7 +63,10 @@
         'xSafeLastScan',
         'xSafeJob'
       ]);
-      if (res.xSafeConfig) config = { ...DEFAULT_CONFIG, ...res.xSafeConfig };
+      if (res.xSafeConfig) {
+        config = { ...DEFAULT_CONFIG, ...res.xSafeConfig };
+        isZh = computeIsZh(config.uiLanguage);
+      }
       if (Array.isArray(res.xSafeHistory)) {
         const oneDayAgo = Date.now() - DAY;
         historyTimestamps = res.xSafeHistory.filter((ts) => ts > oneDayAgo);
@@ -1201,13 +1211,24 @@
   chrome.storage.onChanged.addListener((changes, area) => {
     if (area !== 'local') return;
     if (changes.xSafeConfig && changes.xSafeConfig.newValue) {
+      const prevIsZh = isZh;
       config = { ...DEFAULT_CONFIG, ...changes.xSafeConfig.newValue };
-      if ($('x-cfg-target')) $('x-cfg-target').value = config.targetFilter || 'non_blue';
-      if ($('x-cfg-hourly')) $('x-cfg-hourly').value = config.hourlyLimit;
-      if ($('x-cfg-daily')) $('x-cfg-daily').value = config.dailyLimit;
-      if ($('x-cfg-min')) $('x-cfg-min').value = config.minDelaySec;
-      if ($('x-cfg-max')) $('x-cfg-max').value = config.maxDelaySec;
-      updatePanelUI();
+      isZh = computeIsZh(config.uiLanguage);
+      if (prevIsZh !== isZh) {
+        const oldPanel = $('x-safe-panel');
+        if (oldPanel) oldPanel.remove();
+        injectPanel();
+        applyAway();
+        document.querySelectorAll('.x-keep-btn').forEach((el) => el.remove());
+        if (isOwnFollowingPage()) scanCurrentPage();
+      } else {
+        if ($('x-cfg-target')) $('x-cfg-target').value = config.targetFilter || 'non_blue';
+        if ($('x-cfg-hourly')) $('x-cfg-hourly').value = config.hourlyLimit;
+        if ($('x-cfg-daily')) $('x-cfg-daily').value = config.dailyLimit;
+        if ($('x-cfg-min')) $('x-cfg-min').value = config.minDelaySec;
+        if ($('x-cfg-max')) $('x-cfg-max').value = config.maxDelaySec;
+        updatePanelUI();
+      }
       wakeFromQuotaWaitIfReady();
     }
     if (changes.xSafeHistory && Array.isArray(changes.xSafeHistory.newValue)) {
