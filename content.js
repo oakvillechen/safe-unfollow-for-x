@@ -964,6 +964,7 @@
         <span class="x-title-right">
           <span id="x-safe-mini"></span>
           <span id="x-safe-status" class="x-safe-badge" style="background:#536471;">${t('已停止', 'Idle')}</span>
+          <button type="button" id="x-btn-lang" class="x-icon-btn" style="width:auto;padding:0 5px;font-size:10.5px;font-weight:700;" title="${t('切换为 English', 'Switch to 中文')}">${isZh ? 'EN' : '中'}</button>
           <button id="x-btn-min" class="x-icon-btn" title="${t('最小化 / 展开', 'Minimize / Expand')}">—</button>
         </span>
       </h3>
@@ -1035,6 +1036,22 @@
     }
 
     setupPanelWindowing(panel);
+
+    const langBtn = $('x-btn-lang');
+    if (langBtn) {
+      langBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        config.uiLanguage = isZh ? 'en' : 'zh_CN';
+        isZh = computeIsZh(config.uiLanguage);
+        saveStorage();
+        const oldPanel = $('x-safe-panel');
+        if (oldPanel) oldPanel.remove();
+        injectPanel();
+        applyAway();
+        document.querySelectorAll('.x-keep-btn').forEach((el) => el.remove());
+        if (isOwnFollowingPage()) scanCurrentPage();
+      });
+    }
 
     const saveCfgFromInputs = () => {
       const h = parseInt($('x-cfg-hourly').value, 10) || 30;
